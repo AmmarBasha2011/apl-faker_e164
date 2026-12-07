@@ -2,7 +2,7 @@
   "name": "faker_e164",
   "package": "faker-e164",
   "version": "1.0.0",
-  "title": "مكتبة faker_e164 — مكتبة faker_e164 للغة APL للغة APL",
+  "title": "مكتبة faker_e164 للغة APL",
   "description": "مكتبة faker_e164 للغة APL. كلمات عربية للغة APL تلف حزمة faker_e164.",
   "entry": "faker_e164_funcs.py",
   "license": "PSF-2.0",
